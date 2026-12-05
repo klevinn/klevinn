@@ -25,7 +25,7 @@
 *Building things, breaking things, and figuring out how they work.*
 
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-39D353?style=flat-square&labelColor=101510)
-![Focus](https://img.shields.io/badge/FOCUS-ENGINEERING-39D353?style=flat-square&labelColor=101510)
+![Focus](https://img.shields.io/badge/FOCUS-CYBER-39D353?style=flat-square&labelColor=101510)
 
 </div>
 
