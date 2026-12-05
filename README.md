@@ -112,9 +112,7 @@ Currently working on getting back into my cybersecurity prime.
 ```bash
 echo "Always open to learning, collaborating, and building."
 ```
-
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/calvin-lai-671971225/)
 
 <div align="center">
 
