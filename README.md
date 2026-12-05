@@ -18,7 +18,7 @@
 
 **Cybersecurity Enthusiast · Software Developer · Curious Troublemaker**
 
-*Curious enough to explore. Technical enough to build. Troublesome enough to question how things work.*
+*Curious enough to explore. Technical enough to build. Stubborn enough to question how things work.*
 
 </div>
 
@@ -30,7 +30,7 @@
 NAME="Calvin"
 FOCUS="Cybersecurity"
 INTEREST="Software Development"
-PERSONALITY="Curious Troublemaker"
+PERSONALITY="Troublemaker"
 
 CURRENT_MISSION="Recovering my cybersecurity prime"
 STATUS="Sharpening my technical skills"
@@ -59,6 +59,8 @@ Still learning. Still experimenting. Still breaking things (responsibly).
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-101510?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-101510?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-101510?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-101510?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![HTML5](https://img.shields.io/badge/HTML5-101510?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-101510?style=flat-square&logo=css3&logoColor=1572B6)
 
@@ -69,19 +71,23 @@ Still learning. Still experimenting. Still breaking things (responsibly).
 ![Node.js](https://img.shields.io/badge/Node.js-101510?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101510?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 
+**Security & Infrastructure**
+
+![Wazuh](https://img.shields.io/badge/Wazuh-101510?style=flat-square&logo=wazuh&logoColor=00AEEF)
+![privacyIDEA](https://img.shields.io/badge/privacyIDEA-101510?style=flat-square&logoColor=39D353)
+
 **Tools & Technologies**
 
 ![Git](https://img.shields.io/badge/Git-101510?style=flat-square&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-101510?style=flat-square&logo=github&logoColor=FFFFFF)
-![grammY](https://img.shields.io/badge/grammY-101510?style=flat-square&logo=telegram&logoColor=26A5E4)
-![REST API](https://img.shields.io/badge/REST_APIs-101510?style=flat-square&logo=fastapi&logoColor=009688)
+![REST APIs](https://img.shields.io/badge/REST_APIs-101510?style=flat-square&logo=fastapi&logoColor=009688)
 
 ### `$ ls ~/notable-projects`
 
 | Project | Description |
 |---|---|
 | **Mirai** | Software engineering project with an emphasis on application security |
-| **CSPJ Project** | Collaborative software development project |
+| **CSPJ** | Security infrastructure group project involving Wazuh and privacyIDEA |
 | **EkoSpeak** | Telegram translation bot with pronunciation features |
 | **Portfolio** | My personal space for projects, experiments and ideas |
 
@@ -112,7 +118,7 @@ Currently working on getting back into my cybersecurity prime.
 ```bash
 echo "Always open to learning, collaborating, and building."
 ```
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/calvin-lai-671971225/)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/lai-zhenyi-calvin/)
 
 <div align="center">
 
