@@ -1,67 +1,149 @@
-<div align="center">
-  <p>
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=500&center=true&vCenter=true&width=435&lines=Welcome+to+Calvin's+Profile!!;Cybersecurity+%26+Digital+Forensics+Student;Always+Learning;Contact+me+about+anything!" alt="Typing SVG" /></a>
-  </p>
-  <p>
-    <a href="https://www.linkedin.com/in/calvin-lai-671971225/" target="_blank"> <img src='https://img.shields.io/badge/CalvinLai-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white' alt='linkedin logo' height='30'></a>
-    <a href="https://discordapp.com/users/250277986736013313" target="_blank"><img src="https://img.shields.io/badge/@klevinn%5F-%237289DA.svg?&style=for-the-badge&logo=discord&logoColor=white" alt = "discord" height=30/></a>
-    <a href="#" target="_blank"><img src='https://img.shields.io/badge/@woyaochibingqiling-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white' alt='telegram logo' height='30'></a>
-  </p>
-</div>
-
-## <img height="40" src="https://github.com/klevinn/klevinn/blob/main/assets/about.gif"/> About Me
-
-I'm Calvin and I have experience in both frontend and backend development. I have mainly used Python but am and will always be learning different languages to be used in my coding journey.
-
-#### Hobbies
-- Reading Manga, Light Novels
-- Listening to Music
-- Basketball
-
-#### Currently Working On:
-- 🌱 React Portfolio (Hiatus)
-- 🌱 Learning Golang
-
-#### Learning:
-- 🤔ReactJS
-- 🤔Golang
-
-## <img height="40" src="https://github.com/klevinn/klevinn/blob/main/assets/skills.gif"/> Skills & Experience
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=css,html,js,mysql,py,sqlite,flask&perline=5" />
-  </a> <br/>
-  <a href="https://github.com/klevinn"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=klevinn&layout=compact&theme=dark&hide=html" alt="klevinn's top languages"></a>
-</p>
-
-<!-- ### Competitions
-- CodeForces -->
-
-<!-- ## <img height="40" src="https://github.com/klevinn/klevinn/blob/main/assets/skills.gif"/> Interested in
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=css,html,js,mysql,py,sqlite,flask&perline=5" />
-  </a>
-</p> -->
-
-##
-<p align="center">
-  <a href="https://github.com/klevinn"><img src="https://github-readme-stats.vercel.app/api?username=klevinn&count_private=true&show_icons=true&theme=gruvbox" alt="klevinn's github stats"></a>
-</p>
 
 <!--
-**klevinn/klevinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+  GitHub Profile README
+  Theme: Classic Terminal
+  Palette: Black / Terminal Green
 -->
+
+<!-- ==================== HEADER ==================== -->
+
+<div align="center">
+
+```text
+ ██████╗ █████╗ ██╗     ██╗   ██╗██╗███╗   ██╗
+██╔════╝██╔══██╗██║     ██║   ██║██║████╗  ██║
+██║     ███████║██║     ██║   ██║██║██╔██╗ ██║
+██║     ██╔══██║██║     ╚██╗ ██╔╝██║██║╚██╗██║
+╚██████╗██║  ██║███████╗ ╚████╔╝ ██║██║ ╚████║
+ ╚═════╝╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚═╝╚═╝  ╚═══╝
+```
+
+### `> Hello, World!`
+
+**Developer · Builder · Lifelong Learner**
+
+*Building things, breaking things, and figuring out how they work.*
+
+![Status](https://img.shields.io/badge/STATUS-ONLINE-39D353?style=flat-square&labelColor=101510)
+![Focus](https://img.shields.io/badge/FOCUS-ENGINEERING-39D353?style=flat-square&labelColor=101510)
+
+</div>
+
+---
+
+<!-- ==================== ABOUT ==================== -->
+
+### `$ whoami`
+
+```bash
+NAME="Calvin"
+ROLE="Aspiring Software Engineer"
+INTERESTS=("Software Engineering" "Problem Solving" "Technology")
+
+CURRENT_MINDSET="Always learning. Always building."
+```
+
+I'm interested in understanding how things work under the hood
+and turning ideas into practical software.
+
+I enjoy exploring new technologies, experimenting with ideas,
+and building projects that challenge me to think differently.
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+### `$ tech --list`
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-101510?style=flat-square&logo=typescript&logoColor=39D353)
+![JavaScript](https://img.shields.io/badge/JavaScript-101510?style=flat-square&logo=javascript&logoColor=39D353)
+
+**Frameworks & Runtime**
+
+![React](https://img.shields.io/badge/React-101510?style=flat-square&logo=react&logoColor=39D353)
+![Next.js](https://img.shields.io/badge/Next.js-101510?style=flat-square&logo=nextdotjs&logoColor=39D353)
+![Node.js](https://img.shields.io/badge/Node.js-101510?style=flat-square&logo=nodedotjs&logoColor=39D353)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101510?style=flat-square&logo=tailwindcss&logoColor=39D353)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-101510?style=flat-square&logo=git&logoColor=39D353)
+![GitHub](https://img.shields.io/badge/GitHub-101510?style=flat-square&logo=github&logoColor=39D353)
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+### `$ ls ./projects`
+
+A collection of things I've built and experimented with.
+
+| Project | Description |
+|:---|:---|
+| **Mirai** | Academic software engineering project |
+| **CourseFinity** | Web application project |
+| **LinguaBot** | Telegram translation bot with pronunciation features |
+| **DSA Assignment** | Data structures and algorithms |
+| **Blog Website** | Personal web development project |
+
+> Explore my repositories for more details, implementation decisions and source code.
+
+---
+
+<!-- ==================== LEARNING ==================== -->
+
+### `$ learning --current`
+
+```bash
+[+] Software Engineering
+[+] Full-Stack Development
+[+] Application Security
+[+] System Design
+[+] Building Better Projects
+```
+
+Always looking for opportunities to learn, experiment,
+and improve my engineering fundamentals.
+
+---
+
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+### `$ git stats`
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=101510&title_color=39D353&text_color=C9D1D9&icon_color=39D353&hide_title=false)
+
+</div>
+
+---
+
+<!-- ==================== CONTACT ==================== -->
+
+### `$ connect`
+
+```bash
+echo "Let's connect and build something interesting."
+```
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-101510?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/YOUR_GITHUB_USERNAME)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101510?style=for-the-badge&logo=linkedin&logoColor=39D353)](YOUR_LINKEDIN_URL)
+
+</div>
+
+<div align="center">
+
+```text
+$ exit
+
+Thanks for visiting.
+Have a great day. _
+```
+
+</div>
