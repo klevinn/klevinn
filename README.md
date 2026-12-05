@@ -1,149 +1,128 @@
 
-<!--
-  GitHub Profile README
-  Theme: Classic Terminal
-  Palette: Black / Terminal Green
--->
-
-<!-- ==================== HEADER ==================== -->
-
 <div align="center">
 
 ```text
- ██████╗ █████╗ ██╗     ██╗   ██╗██╗███╗   ██╗
-██╔════╝██╔══██╗██║     ██║   ██║██║████╗  ██║
-██║     ███████║██║     ██║   ██║██║██╔██╗ ██║
-██║     ██╔══██║██║     ╚██╗ ██╔╝██║██║╚██╗██║
-╚██████╗██║  ██║███████╗ ╚████╔╝ ██║██║ ╚████║
- ╚═════╝╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚═╝╚═╝  ╚═══╝
+     ______________________
+    |  __________________  |
+    | |                  | |
+    | |   CALVIN.EXE     | |
+    | |   LOADING...     | |
+    | |__________________| |
+    |______________________|
+           |      |
+        ___|______|___
+       |______________|
 ```
 
-### `> Hello, World!`
+### `Hello, World!` I'm Calvin.
 
-**Developer · Builder · Lifelong Learner**
+**Cybersecurity Enthusiast · Software Developer · Curious Troublemaker**
 
-*Building things, breaking things, and figuring out how they work.*
-
-![Status](https://img.shields.io/badge/STATUS-ONLINE-39D353?style=flat-square&labelColor=101510)
-![Focus](https://img.shields.io/badge/FOCUS-CYBER-39D353?style=flat-square&labelColor=101510)
+*Curious enough to explore. Technical enough to build. Troublesome enough to question how things work.*
 
 </div>
 
 ---
-
-<!-- ==================== ABOUT ==================== -->
 
 ### `$ whoami`
 
 ```bash
 NAME="Calvin"
-ROLE="Aspiring Software Engineer"
-INTERESTS=("Software Engineering" "Problem Solving" "Technology")
+FOCUS="Cybersecurity"
+INTEREST="Software Development"
+PERSONALITY="Curious Troublemaker"
 
-CURRENT_MINDSET="Always learning. Always building."
+CURRENT_MISSION="Recovering my cybersecurity prime"
+STATUS="Sharpening my technical skills"
 ```
 
-I'm interested in understanding how things work under the hood
-and turning ideas into practical software.
+Primarily interested in cybersecurity, particularly understanding how systems work, identifying weaknesses, and exploring how they can be made more secure.
 
-I enjoy exploring new technologies, experimenting with ideas,
-and building projects that challenge me to think differently.
+I also enjoy software development — building applications, experimenting with technologies, and turning ideas into something functional.
 
----
+Still learning. Still experimenting. Still breaking things (responsibly).
 
-<!-- ==================== TECH STACK ==================== -->
+### `$ cat interests.txt`
+
+```text
+[01] Cybersecurity & Red Teaming
+[02] Software Development
+[03] Psychology & Human Behaviour
+[04] Anime
+[05] Basketball
+[06] Problem Solving
+```
 
 ### `$ tech --list`
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-101510?style=flat-square&logo=typescript&logoColor=39D353)
-![JavaScript](https://img.shields.io/badge/JavaScript-101510?style=flat-square&logo=javascript&logoColor=39D353)
+![JavaScript](https://img.shields.io/badge/JavaScript-101510?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-101510?style=flat-square&logo=typescript&logoColor=3178C6)
+![HTML5](https://img.shields.io/badge/HTML5-101510?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-101510?style=flat-square&logo=css3&logoColor=1572B6)
 
 **Frameworks & Runtime**
 
-![React](https://img.shields.io/badge/React-101510?style=flat-square&logo=react&logoColor=39D353)
-![Next.js](https://img.shields.io/badge/Next.js-101510?style=flat-square&logo=nextdotjs&logoColor=39D353)
-![Node.js](https://img.shields.io/badge/Node.js-101510?style=flat-square&logo=nodedotjs&logoColor=39D353)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101510?style=flat-square&logo=tailwindcss&logoColor=39D353)
+![React](https://img.shields.io/badge/React-101510?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-101510?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-101510?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101510?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 
-**Tools & Platforms**
+**Tools & Technologies**
 
-![Git](https://img.shields.io/badge/Git-101510?style=flat-square&logo=git&logoColor=39D353)
-![GitHub](https://img.shields.io/badge/GitHub-101510?style=flat-square&logo=github&logoColor=39D353)
+![Git](https://img.shields.io/badge/Git-101510?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-101510?style=flat-square&logo=github&logoColor=FFFFFF)
+![grammY](https://img.shields.io/badge/grammY-101510?style=flat-square&logo=telegram&logoColor=26A5E4)
+![REST API](https://img.shields.io/badge/REST_APIs-101510?style=flat-square&logo=fastapi&logoColor=009688)
 
----
-
-<!-- ==================== PROJECTS ==================== -->
-
-### `$ ls ./projects`
-
-A collection of things I've built and experimented with.
+### `$ ls ~/notable-projects`
 
 | Project | Description |
-|:---|:---|
-| **Mirai** | Academic software engineering project |
-| **CourseFinity** | Web application project |
-| **LinguaBot** | Telegram translation bot with pronunciation features |
-| **DSA Assignment** | Data structures and algorithms |
-| **Blog Website** | Personal web development project |
+|---|---|
+| **Mirai** | Software engineering project with an emphasis on application security |
+| **CSPJ Project** | Collaborative software development project |
+| **EkoSpeak** | Telegram translation bot with pronunciation features |
+| **Portfolio** | My personal space for projects, experiments and ideas |
 
-> Explore my repositories for more details, implementation decisions and source code.
+### `$ sudo ./rebuild.sh`
 
----
+Currently working on getting back into my cybersecurity prime.
 
-<!-- ==================== LEARNING ==================== -->
-
-### `$ learning --current`
-
-```bash
-[+] Software Engineering
-[+] Full-Stack Development
-[+] Application Security
-[+] System Design
-[+] Building Better Projects
+```text
+[+] Improving my technical foundations
+[+] Rebuilding my cybersecurity knowledge
+[+] Exploring red teaming
+[+] Strengthening my software development skills
+[>] Developing WhereToEat
 ```
 
-Always looking for opportunities to learn, experiment,
-and improve my engineering fundamentals.
+**WhereToEat** — A food discovery and decision-making application that helps users find places to eat through natural-language preferences and personalised shortlists.
 
----
-
-<!-- ==================== GITHUB ACTIVITY ==================== -->
-
-### `$ git stats`
+### `$ neofetch`
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=101510&title_color=39D353&text_color=C9D1D9&icon_color=39D353&hide_title=false)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=101510&title_color=39D353&text_color=C9D1D9&icon_color=39D353)
 
 </div>
-
----
-
-<!-- ==================== CONTACT ==================== -->
 
 ### `$ connect`
 
 ```bash
-echo "Let's connect and build something interesting."
+echo "Always open to learning, collaborating, and building."
 ```
 
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-101510?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/YOUR_GITHUB_USERNAME)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-101510?style=for-the-badge&logo=linkedin&logoColor=39D353)](YOUR_LINKEDIN_URL)
-
-</div>
+- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
 
 <div align="center">
 
 ```text
-$ exit
-
-Thanks for visiting.
-Have a great day. _
+Thanks for stopping by.
+Stay curious. Keep exploring.
 ```
+
+`exit 0`
 
 </div>
