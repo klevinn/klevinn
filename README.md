@@ -1,4 +1,3 @@
-
 <div align="center">
 
 ```text
@@ -14,111 +13,105 @@
        |______________|
 ```
 
-### `Hello, World!` I'm Calvin.
+### Hello, World! I'm Calvin.
 
-**Cybersecurity Enthusiast · Software Developer · Curious Troublemaker**
-
-*Curious enough to explore. Technical enough to build. Stubborn enough to question how things work.*
+**Cybersecurity Enthusiast · Software Developer · Practical Problem Solver**
 
 </div>
+
+## `$ whoami`
+
+```text
+NAME="Calvin Lai"
+FOCUS="Cybersecurity and software development"
+APPROACH="Learn by building, testing, and documenting"
+STATUS="Rebuilding my cybersecurity foundations"
+```
+
+I am a developer interested in how systems behave, where they fail, and how practical software can solve everyday problems. My work spans full-stack applications, Telegram bots, Discord bots, API integrations and security-conscious backend design.
+
+I use projects to develop my skills rather than as demonstrations of finished expertise. That means testing assumptions, documenting limitations and improving the implementation as I learn.
+
+## `$ ls ~/featured-projects`
+
+### WhatToEat
+
+**Completed and deployed**
+
+WhatToEat helps users discover nearby places to eat in Singapore and turn a shortlist into a decision. The app combines location search, restaurant discovery, an interactive map and two decision workflows.
+
+- Repository: [klevinn/WhatToEat](https://github.com/klevinn/WhatToEat)
+- Live app: [Open WhatToEat](https://what-to-eat-klein-bd21.vercel.app)
 
 ---
 
-### `$ whoami`
+### EkoSpeak
 
-```bash
-NAME="Calvin"
-FOCUS="Cybersecurity"
-INTEREST="Software Development"
-PERSONALITY="Troublemaker"
+**Core functionality complete**
 
-CURRENT_MISSION="Recovering my cybersecurity prime"
-STATUS="Sharpening my technical skills"
-```
+EkoSpeak is a TypeScript Telegram bot for natural translation, word-by-word breakdown and pronunciation guides. It uses DeepL as the primary translation provider and MyMemory as a fallback for selected temporary failures.
 
-Primarily interested in cybersecurity, particularly understanding how systems work, identifying weaknesses, and exploring how they can be made more secure.
+- Repository: [klevinn/Ekospeak](https://github.com/klevinn/Ekospeak)
+- Deployment: Not yet hosted; the bot currently runs locally
 
-I also enjoy software development — building applications, experimenting with technologies, and turning ideas into something functional.
+---
 
-Still learning. Still experimenting. Still breaking things (responsibly).
+### Watchtower
 
-### `$ cat interests.txt`
+**In development**
 
-```text
-[01] Cybersecurity & Red Teaming
-[02] Software Development
-[03] Psychology & Human Behaviour
-[04] Anime
-[05] Basketball
-[06] Problem Solving
-```
+Watchtower is a self-hosted Discord bot that monitors webpages for meaningful content changes. It is designed around per-server watch settings, text normalisation, SQLite snapshots and a persistent notification queue.
 
-### `$ tech --list`
+- Repository: [klevinn/watchtower](https://github.com/klevinn/watchtower)
+- Deployment: Local/self-hosted; no public deployment
 
-**Languages**
+> Watchtower is an ongoing private project. The repository is visible only to authorised users.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-101510?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-101510?style=flat-square&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-101510?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-101510?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![HTML5](https://img.shields.io/badge/HTML5-101510?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-101510?style=flat-square&logo=css3&logoColor=1572B6)
+## `$ tech --list`
 
-**Frameworks & Runtime**
-
-![React](https://img.shields.io/badge/React-101510?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-101510?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
-![Node.js](https://img.shields.io/badge/Node.js-101510?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101510?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-
-**Security & Infrastructure**
-
-![Wazuh](https://img.shields.io/badge/Wazuh-101510?style=flat-square&logo=wazuh&logoColor=00AEEF)
-![privacyIDEA](https://img.shields.io/badge/privacyIDEA-101510?style=flat-square&logoColor=39D353)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-101510?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-101510?style=flat-square&logo=github&logoColor=FFFFFF)
-![REST APIs](https://img.shields.io/badge/REST_APIs-101510?style=flat-square&logo=fastapi&logoColor=009688)
-
-### `$ ls ~/notable-projects`
-
-| Project | Description |
+| Area | Technologies and usage |
 |---|---|
-| **Mirai** | Software engineering project with an emphasis on application security |
-| **CSPJ** | Security infrastructure group project involving Wazuh and privacyIDEA |
-| **EkoSpeak** | Telegram translation bot with pronunciation features |
-| **Portfolio** | My personal space for projects, experiments and ideas |
+| Languages | TypeScript, JavaScript, Python, Java, HTML, CSS |
+| Web | React, Next.js, Node.js, Tailwind CSS, CSS Modules |
+| APIs and services | REST APIs, OpenStreetMap, OneMap, Telegram Bot API, DeepL, Discord.js |
+| Data and infrastructure | SQLite, Drizzle ORM, Redis, Leaflet |
+| Testing and tooling | Vitest, Playwright, React Testing Library, ESLint, GitHub Actions, Git |
+| Cybersecurity | Input and URL validation, SSRF controls, rate limiting, session handling, security test suites |
 
-### `$ sudo ./rebuild.sh`
+This is a working stack rather than a proficiency ranking. TypeScript and Node.js appear across several recent projects; Python and Java come from earlier coursework and exercises.
 
-Currently working on getting back into my cybersecurity prime.
+## `$ cat interests.txt`
 
 ```text
-[+] Improving my technical foundations
-[+] Rebuilding my cybersecurity knowledge
-[+] Exploring red teaming
-[+] Strengthening my software development skills
-[>] Developing WhereToEat
+[01] Web application development
+[02] Cybersecurity and defensive system design
+[03] API integration and backend reliability
+[04] Security testing and threat modelling
+[05] Psychology and human behaviour
+[06] Problem solving and learning new tools
 ```
 
-**WhereToEat** — A food discovery and decision-making application that helps users find places to eat through natural-language preferences and personalised shortlists.
+## `$ cat current-work.txt`
 
-### `$ neofetch`
+```text
+CURRENT=Building and hardening small, practical applications
+LEARNING=Rebuilding cybersecurity foundations
+EXPERIMENTING=Discord bots, monitoring systems, and threat-aware design
+NEXT=Developing a more consistent testing and deployment workflow
+```
+
+## `$ neofetch`
 
 <div align="center">
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=klevinn&hide_border=true&bg_color=101510&title_color=39D353&text_color=C9D1D9&icon_color=39D353)
+![GitHub Statistics for klevinn](https://github-stats-extended.vercel.app/api?username=klevinn&hide_border=true&bg_color=101510&title_color=39D353&text_color=C9D1D9&icon_color=39D353)
 
 </div>
 
-### `$ connect`
+## `$ connect`
 
-```bash
-echo "Always open to learning, collaborating, and building."
-```
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/lai-zhenyi-calvin/)
+- GitHub: [klevinn](https://github.com/klevinn)
+- LinkedIn: [Calvin](https://www.linkedin.com/in/lai-zhenyi-calvin/)
 
 <div align="center">
 
